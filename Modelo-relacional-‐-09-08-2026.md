@@ -1,1 +1,2 @@
-<img width="638" height="532" alt="Modelo Relacional SW2" src="https://github.com/user-attachments/assets/0eda5f88-f181-4554-bff5-bcd7208a9dd3" />
+
+<img width="679" height="532" alt="Modelo relacional SW2png" src="https://github.com/user-attachments/assets/2377a22a-20d5-48b2-be76-3834a2d9ebc5" />
